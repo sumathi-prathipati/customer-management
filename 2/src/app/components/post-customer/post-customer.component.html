@@ -1,0 +1,25 @@
+<div class="container">
+    <div class="form-container">
+        <button routerLink="">LIST</button>
+        <h2 class="form-title"> POST NEW CUSTOMER</h2>
+        <form [formGroup]="postCustomerForm">
+            <div class="form-group">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" formControlName="name">
+            </div>
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email" formControlName="email">
+            </div>
+            <div class="form-group">
+                <label for="password">Password:</label>
+                <input type="text" id="password" name="password" formControlName="password">
+            </div>
+            <div class="form-group">
+                <label for="phoneno">PhoneNo</label>
+                <input type="tel" id="phoneno" name="phoneno" formControlName="phoneno">
+            </div>
+            <button type="submit" (click)="postCustomer()">POST</button>
+        </form>
+    </div>
+</div>

@@ -1,0 +1,24 @@
+<button class="btn-new" routerLink="customer">POST NEW CUSTOMER</button>
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Password</th>
+            <th>Phoneno</th>
+            <th>Action</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let customer of customers">
+            <td>{{customer.name}}</td>
+            <td>{{customer.email}}</td>
+            <td>{{customer.password}}</td>
+            <td>{{customer.phoneno}}</td>
+            <td>
+                <button class="btn-update" routerLink="/customer/{{customer.id}}">update</button>
+                <button class="btn-delete" (click)="deletecustomer(customer.id)">delete</button>
+            </td>
+        </tr>
+    </tbody>
+</table>
